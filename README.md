@@ -16,6 +16,7 @@ My Java DSA and LeetCode Solutions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/karneshbs/DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0383-ransom-note](https://github.com/karneshbs/DSA/tree/main/0383-ransom-note/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/karneshbs/DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 ## Sliding Window
@@ -26,4 +27,8 @@ My Java DSA and LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/karneshbs/DSA/tree/main/0383-ransom-note/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/karneshbs/DSA/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
